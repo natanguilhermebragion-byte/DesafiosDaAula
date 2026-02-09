@@ -1,0 +1,1 @@
+Segue as atividades que foram passadas.
