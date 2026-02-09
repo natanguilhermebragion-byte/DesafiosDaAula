@@ -1,3 +1,11 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Atividade 5!</title>
+</head>
+
 <?php
 
 $alunos = [
@@ -55,3 +63,7 @@ echo "</tbody>
 echo "<br>media das notas: " . number_format($media, 2, ',', '.');
 
 ?>
+
+<body>
+</body>
+</html>
